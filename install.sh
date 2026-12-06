@@ -51,6 +51,7 @@ brew install --cask zed
 brew install ffmpeg
 brew install yt-dlp
 brew install mole
+brew install node
 brew install mattbirchler/tap/quicksubs
 
 #Instalar todos os aplicativos da Mac App Store
